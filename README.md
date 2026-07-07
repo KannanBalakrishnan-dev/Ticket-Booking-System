@@ -1,4 +1,4 @@
-# VDesk — Premium IT Support Hub (v1.2)
+#Premium IT Support Hub (v1.2)
 
 ## Project Info
 - **Project:** VDesk — IT Support & Asset Management System
